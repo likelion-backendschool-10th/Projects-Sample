@@ -6,7 +6,7 @@
 
 강사님과 Mac 사용자는 운영체제가 다르기 때문에 Ubuntu를 실행하는 방식에 차이가 있습니다.
 
-### 강사님 환경: Windows + WSL2
+### 강사님 권장 환경: Windows + WSL2
 
 Windows에서는 WSL2(Windows Subsystem for Linux)를 이용하여 Windows 내부에서 Linux 환경을 실행합니다.
 
